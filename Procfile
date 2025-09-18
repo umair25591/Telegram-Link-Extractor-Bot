@@ -1,0 +1,1 @@
+extractor: python link_extractor_bot.py
